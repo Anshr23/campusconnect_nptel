@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "dffcd80ef0a73a9b09232c2f",
+    "createdAt": "2026-11-04T05:19:06.371Z",
+    "updatedAt": "2026-11-04T05:19:06.371Z",
+    "event": "c05d23962bdc3c7b47ad5e4b",
+    "user": "5e01d63903576788b6f2c87e",
+    "ticketCode": "CC-2026-HK89A",
+    "qrCode": "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=CAMPUSCONNECT|TICKET:CC-2026-HK89A|EVENT:HackMAIT%202026%20-%2036-Hour%20National%20Hackathon|STUDENT:Ansh%20Rai",
+    "seatNumber": 48,
+    "status": "confirmed",
+    "registeredAt": "2026-11-04T05:19:06.371Z"
+  },
+  {
+    "_id": "6acb62dcbdfddbaceb61ad26",
+    "createdAt": "2026-11-04T05:19:06.371Z",
+    "updatedAt": "2026-11-04T05:19:06.371Z",
+    "event": "f6a8783ce34bba7947094e35",
+    "user": "5e01d63903576788b6f2c87e",
+    "ticketCode": "CC-2026-RW14B",
+    "qrCode": "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=CAMPUSCONNECT|TICKET:CC-2026-RW14B|EVENT:RoboWars%20%26%20Autonomous%20Drone%20Showcase|STUDENT:Ansh%20Rai",
+    "seatNumber": 65,
+    "status": "confirmed",
+    "registeredAt": "2026-11-04T05:19:06.371Z"
+  }
+]

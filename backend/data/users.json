@@ -1,0 +1,49 @@
+[
+  {
+    "_id": "5e01d63903576788b6f2c87e",
+    "createdAt": "2026-11-04T05:19:06.369Z",
+    "updatedAt": "2026-11-04T05:19:06.370Z",
+    "name": "Ansh Rai",
+    "email": "ansh.student@mait.ac.in",
+    "password": "$2a$10$oxljqYeeRr67w68Fqs0OX.O/XGGqTFn.kpGxv7d5yPOqfvdHJjJTm",
+    "role": "student",
+    "department": "AIML",
+    "studentId": "161154802723",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+    "_id": "eebbb1ae55f51ce200f44a25",
+    "createdAt": "2026-11-04T05:19:06.370Z",
+    "updatedAt": "2026-11-04T05:19:06.370Z",
+    "name": "ACM Club Lead",
+    "email": "acm.admin@mait.ac.in",
+    "password": "$2a$10$oxljqYeeRr67w68Fqs0OX.O/XGGqTFn.kpGxv7d5yPOqfvdHJjJTm",
+    "role": "club_admin",
+    "department": "CSE",
+    "clubName": "ACM Student Chapter",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+    "_id": "a72855be8e694cfde2d4e1d7",
+    "createdAt": "2026-11-04T05:19:06.370Z",
+    "updatedAt": "2026-11-04T05:19:06.370Z",
+    "name": "Robotics Society Lead",
+    "email": "robotics.admin@mait.ac.in",
+    "password": "$2a$10$oxljqYeeRr67w68Fqs0OX.O/XGGqTFn.kpGxv7d5yPOqfvdHJjJTm",
+    "role": "club_admin",
+    "department": "ECE",
+    "clubName": "Robotics & Automation Society",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+    "_id": "591fecd35c4b14091c3f251d",
+    "createdAt": "2026-11-04T05:19:06.370Z",
+    "updatedAt": "2026-11-04T05:19:06.370Z",
+    "name": "Dr. Neetu Garg",
+    "email": "neetu.faculty@mait.ac.in",
+    "password": "$2a$10$oxljqYeeRr67w68Fqs0OX.O/XGGqTFn.kpGxv7d5yPOqfvdHJjJTm",
+    "role": "faculty",
+    "department": "CSE",
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80"
+  }
+]
